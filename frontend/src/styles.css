@@ -1,0 +1,10 @@
+body{ font-family: Arial, sans-serif; margin:0; padding:0; background:#99afda;}
+.container{ max-width:1000px; margin:24px auto; padding:16px;}
+.card{ background:#fbf6f6; padding:16px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-bottom:16px;}
+.row{ display:flex; gap:12px; align-items:center;}
+.col{ flex:1;}
+.btn{ padding:8px 12px; border-radius:6px; border:none; cursor:pointer;}
+.btn-primary{ background:#1976d2; color:#fff;}
+.small{ font-size:13px; color:#666;}
+.expense-list{ margin-top:12px;}
+.expense-item{ display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #eee;}
